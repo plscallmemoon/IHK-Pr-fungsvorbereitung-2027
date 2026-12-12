@@ -1,8 +1,8 @@
 # 📚 IHK Prüfungsvorbereitung 2027
 
-### Fachinformatiker für Anwendungsentwicklung (FIAE)
+### Abschlussprüfung Teil 2 · Fachinformatiker für Anwendungsentwicklung (FIAE)
 
-Hier findest du alles, was du für die Abschlussprüfung als Fachinformatiker Anwendungsentwicklung brauchst. Die Themen sind nach den Prüfungsteilen sortiert, damit du gezielt lernen kannst. Grundlage ist die Ausbildungsverordnung von 2020 (gestreckte Abschlussprüfung mit Teil 1 und Teil 2).
+Hier findest du alles, was du für Teil 2 der Abschlussprüfung (AP2) als Fachinformatiker Anwendungsentwicklung brauchst. Die Themen sind nach den Prüfungsbereichen sortiert, damit du gezielt lernen kannst. Grundlage ist die Ausbildungsverordnung von 2020.
 
 > 💬 **Fehler gefunden oder Probleme?**
 > Wenn irgendwas nicht stimmt, fehlt oder Komplikationen auftreten, schreib mir einfach auf Instagram: **[@devloopmoon](https://instagram.com/devloopmoon)**
@@ -11,21 +11,7 @@ Hier findest du alles, was du für die Abschlussprüfung als Fachinformatiker An
 ## 🗂️ Inhaltsverzeichnis
 
 1. [Prüfungsaufbau](#aufbau)
-2. [AP Teil 1: Einrichten eines IT gestützten Arbeitsplatzes](#ap1)
-   * [Kundenanforderungen und Beratung](#ap1a)
-   * [Projektmanagement Grundlagen](#ap1b)
-   * [Wirtschaftlichkeit und Kalkulation](#ap1c)
-   * [Hardware und Arbeitsplatz](#ap1d)
-   * [Betriebssysteme, Software und Lizenzen](#ap1e)
-   * [Netzwerktechnik](#ap1f)
-   * [IT Sicherheit](#ap1g)
-   * [Datenschutz](#ap1h)
-   * [Datensicherung und Verfügbarkeit](#ap1i)
-   * [Grundlagen Programmierung](#ap1j)
-   * [Zahlensysteme und Einheiten](#ap1k)
-   * [Elektrotechnik und Energie](#ap1l)
-   * [Qualitätssicherung und Übergabe](#ap1m)
-3. [AP Teil 2: Planen eines Softwareproduktes](#ga1)
+2. [Planen eines Softwareproduktes](#ga1)
    * [Anforderungsanalyse](#ga1a)
    * [Vorgehensmodelle](#ga1b)
    * [UML Diagramme](#ga1c)
@@ -36,7 +22,7 @@ Hier findest du alles, was du für die Abschlussprüfung als Fachinformatiker An
    * [Softwarequalität und Testplanung](#ga1h)
    * [Versionsverwaltung und Deployment](#ga1i)
    * [Wirtschaftliche Betrachtung](#ga1j)
-4. [AP Teil 2: Entwicklung und Umsetzung von Algorithmen](#ga2)
+3. [Entwicklung und Umsetzung von Algorithmen](#ga2)
    * [Darstellung von Algorithmen](#ga2a)
    * [Grundlagen der Programmierung](#ga2b)
    * [Objektorientierte Programmierung](#ga2c)
@@ -47,7 +33,7 @@ Hier findest du alles, was du für die Abschlussprüfung als Fachinformatiker An
    * [Testen und Fehlerbehandlung](#ga2h)
    * [Datenformate und Schnittstellen](#ga2i)
    * [Sichere Programmierung](#ga2j)
-5. [AP Teil 2: Wirtschafts und Sozialkunde (WiSo)](#wiso)
+4. [Wirtschafts und Sozialkunde (WiSo)](#wiso)
    * [Ausbildung](#wisoa)
    * [Arbeitsrecht](#wisob)
    * [Tarifrecht und Mitbestimmung](#wisoc)
@@ -56,175 +42,33 @@ Hier findest du alles, was du für die Abschlussprüfung als Fachinformatiker An
    * [Wirtschaft und Markt](#wisof)
    * [Verträge](#wisog)
    * [Arbeitsschutz und Nachhaltigkeit](#wisoh)
-6. [Betriebliche Projektarbeit](#projekt)
+5. [Betriebliche Projektarbeit](#projekt)
    * [Projektantrag](#projekta)
    * [Projektdokumentation](#projektb)
    * [Präsentation und Fachgespräch](#projektc)
-7. [Lerntipps](#tipps)
-8. [Kontakt und Fehler melden](#kontakt)
+6. [Lerntipps](#tipps)
+7. [Kontakt und Fehler melden](#kontakt)
 
 
 <a id="aufbau"></a>
 ## 1. 🧩 Prüfungsaufbau
 
-**Abschlussprüfung Teil 1** (20 %)
-* Einrichten eines IT gestützten Arbeitsplatzes
-* Schriftlich, 90 Minuten
-* Findet etwa zur Mitte der Ausbildung statt
-
-**Abschlussprüfung Teil 2** (80 %)
+**Abschlussprüfung Teil 2** (80 % der Gesamtnote)
 * Betriebliche Projektarbeit mit Dokumentation, Präsentation und Fachgespräch (50 %)
 * Planen eines Softwareproduktes, schriftlich 90 Minuten (10 %)
 * Entwicklung und Umsetzung von Algorithmen, schriftlich 90 Minuten (10 %)
 * Wirtschafts und Sozialkunde, schriftlich 60 Minuten (10 %)
 
 **Bestehensregeln**
-* Gesamtergebnis aus Teil 1 und Teil 2 mindestens ausreichend
 * Ergebnis von Teil 2 mindestens ausreichend
 * Projektarbeit mindestens ausreichend
-* Mindestens zwei der drei schriftlichen Bereiche aus Teil 2 mindestens ausreichend
+* Mindestens zwei der drei schriftlichen Bereiche mindestens ausreichend
 * Kein Prüfungsbereich ungenügend
-* Mündliche Ergänzungsprüfung in einem schriftlichen Bereich aus Teil 2 möglich, wenn es knapp ist
-
-
-<a id="ap1"></a>
-## 2. 🖥️ AP Teil 1: Einrichten eines IT gestützten Arbeitsplatzes
-
-<a id="ap1a"></a>
-### Kundenanforderungen und Beratung
-* Kundenanforderungen ermitteln und analysieren
-* Kommunikationsmodelle (Vier Ohren Modell, Eisbergmodell)
-* Gesprächsführung, aktives Zuhören, offene und geschlossene Fragen
-* Marktrecherche und Angebotsvergleich
-* Quantitativer und qualitativer Angebotsvergleich
-* Nutzwertanalyse
-* Kundengerechte Präsentation von Lösungen
-
-<a id="ap1b"></a>
-### Projektmanagement Grundlagen
-* Merkmale eines Projekts
-* Projektphasen und magisches Dreieck
-* Projektstrukturplan
-* Netzplan (FAZ, FEZ, SAZ, SEZ, Puffer, kritischer Pfad)
-* Gantt Diagramm
-* Stakeholderanalyse
-* Risikoanalyse
-* Lastenheft und Pflichtenheft
-* Agile Methoden im Überblick (Scrum, Kanban)
-
-<a id="ap1c"></a>
-### Wirtschaftlichkeit und Kalkulation
-* Kauf, Miete und Leasing im Vergleich
-* Angebotskalkulation (Bezugspreis, Selbstkosten, Verkaufspreis)
-* Handelskalkulation und Skonto, Rabatt
-* Amortisationsrechnung
-* Fixe und variable Kosten, Break Even Point
-* Abschreibung (lineare AfA)
-* Total Cost of Ownership
-
-<a id="ap1d"></a>
-### Hardware und Arbeitsplatz
-* Aufbau eines PCs (CPU, RAM, Mainboard, GPU, Netzteil)
-* Speichermedien (HDD, SSD, NVMe) und deren Kennwerte
-* Schnittstellen (USB, Thunderbolt, HDMI, DisplayPort, PCIe)
-* Bildschirme (Auflösung, Seitenverhältnis, Panel Typen)
-* Peripheriegeräte und Drucker
-* Arbeitsplatzergonomie und Arbeitsstättenverordnung
-* Thin Client, Fat Client, Virtualisierung
-* Cloud Modelle (IaaS, PaaS, SaaS) und Bereitstellungsmodelle
-
-<a id="ap1e"></a>
-### Betriebssysteme, Software und Lizenzen
-* Aufgaben eines Betriebssystems
-* Dateisysteme (NTFS, FAT32, exFAT, ext4)
-* Installation und Konfiguration von Software
-* Benutzer und Rechteverwaltung
-* Lizenzmodelle (Einzelplatz, Volumen, Abo, OEM)
-* Open Source Lizenzen (GPL, MIT, Apache)
-* Updates und Patchmanagement
-
-<a id="ap1f"></a>
-### Netzwerktechnik
-* OSI Modell und TCP/IP Modell
-* Netzwerkgeräte (Switch, Router, Access Point, Firewall)
-* IPv4 Adressierung und Subnetting (CIDR, Subnetzmaske, Broadcast)
-* IPv6 Grundlagen und Kurzschreibweise
-* DHCP, DNS, NAT
-* Ports und Protokolle (HTTP, HTTPS, FTP, SSH, SMTP, IMAP)
-* WLAN Standards und Verschlüsselung (WPA2, WPA3)
-* Netzwerktopologien
-* VLAN und VPN Grundlagen
-
-<a id="ap1g"></a>
-### IT Sicherheit
-* Schutzziele (Vertraulichkeit, Integrität, Verfügbarkeit, Authentizität)
-* BSI IT Grundschutz und Schutzbedarfsfeststellung
-* Bedrohungen (Malware, Phishing, Social Engineering, Ransomware)
-* Symmetrische und asymmetrische Verschlüsselung
-* Hybride Verschlüsselung
-* Hashverfahren und digitale Signaturen
-* Zertifikate und PKI
-* Passwortrichtlinien und Zwei Faktor Authentifizierung
-* Firewall und Virenschutz
-
-<a id="ap1h"></a>
-### Datenschutz
-* DSGVO und BDSG Grundlagen
-* Personenbezogene Daten
-* Grundsätze der Datenverarbeitung
-* Rechte der Betroffenen
-* Technische und organisatorische Maßnahmen (TOM)
-* Datenschutzbeauftragter
-* Auftragsverarbeitung
-
-<a id="ap1i"></a>
-### Datensicherung und Verfügbarkeit
-* Backup Arten (Vollsicherung, inkrementell, differentiell)
-* Generationenprinzip und 3 2 1 Regel
-* RAID Level (0, 1, 5, 6, 10)
-* USV Arten und Einsatz
-* Verfügbarkeit berechnen
-* Archivierung und Aufbewahrungsfristen
-
-<a id="ap1j"></a>
-### Grundlagen Programmierung
-* Pseudocode
-* Struktogramm (Nassi Shneiderman)
-* Programmablaufplan und Aktivitätsdiagramm
-* Variablen und Datentypen
-* Kontrollstrukturen (Verzweigung, Schleifen)
-* Einfache Algorithmen lesen und ergänzen
-* Skripte zur Automatisierung
-
-<a id="ap1k"></a>
-### Zahlensysteme und Einheiten
-* Dual, Oktal, Dezimal und Hexadezimal umrechnen
-* Bit und Byte
-* Dezimalpräfixe und Binärpräfixe (KB und KiB)
-* Speicherbedarf berechnen (Bilder, Videos, Audio)
-* Übertragungszeiten berechnen
-* Zeichenkodierung (ASCII, Unicode, UTF 8)
-
-<a id="ap1l"></a>
-### Elektrotechnik und Energie
-* Spannung, Strom, Widerstand und Ohmsches Gesetz
-* Leistung und Energie berechnen
-* Stromkosten berechnen
-* Energieeffizienz und Green IT
-* Elektrische Sicherheit am Arbeitsplatz
-
-<a id="ap1m"></a>
-### Qualitätssicherung und Übergabe
-* Qualitätsmanagement und PDCA Zyklus
-* ISO 9001 Grundlagen
-* Testen eines eingerichteten Arbeitsplatzes
-* Abnahmeprotokoll und Übergabe an den Kunden
-* Dokumentation und Benutzerschulung
-* Umgang mit Reklamationen
+* Mündliche Ergänzungsprüfung in einem schriftlichen Bereich möglich, wenn es knapp ist
 
 
 <a id="ga1"></a>
-## 3. 📐 AP Teil 2: Planen eines Softwareproduktes
+## 2. 📐 Planen eines Softwareproduktes
 
 <a id="ga1a"></a>
 ### Anforderungsanalyse
@@ -319,7 +163,7 @@ Hier findest du alles, was du für die Abschlussprüfung als Fachinformatiker An
 
 
 <a id="ga2"></a>
-## 4. ⚙️ AP Teil 2: Entwicklung und Umsetzung von Algorithmen
+## 3. ⚙️ Entwicklung und Umsetzung von Algorithmen
 
 <a id="ga2a"></a>
 ### Darstellung von Algorithmen
@@ -422,7 +266,7 @@ Hier findest du alles, was du für die Abschlussprüfung als Fachinformatiker An
 
 
 <a id="wiso"></a>
-## 5. ⚖️ AP Teil 2: Wirtschafts und Sozialkunde (WiSo)
+## 4. ⚖️ Wirtschafts und Sozialkunde (WiSo)
 
 <a id="wisoa"></a>
 ### Ausbildung
@@ -498,7 +342,7 @@ Hier findest du alles, was du für die Abschlussprüfung als Fachinformatiker An
 
 
 <a id="projekt"></a>
-## 6. 🚀 Betriebliche Projektarbeit
+## 5. 🚀 Betriebliche Projektarbeit
 
 <a id="projekta"></a>
 ### Projektantrag
@@ -528,18 +372,18 @@ Hier findest du alles, was du für die Abschlussprüfung als Fachinformatiker An
 
 
 <a id="tipps"></a>
-## 7. 💡 Lerntipps
+## 6. 💡 Lerntipps
 
 * Alte Prüfungen unter Zeitdruck durchrechnen
 * Pseudocode und SQL per Hand schreiben, nicht nur lesen
 * UML Diagramme selbst zeichnen
-* Subnetting und Zahlensysteme regelmäßig üben
+* Klassendiagramme direkt in Code übersetzen und umgekehrt
 * WiSo Fragen mit Karteikarten wiederholen
 * Projektdoku früh anfangen und den Zeitplan ernst nehmen
 
 
 <a id="kontakt"></a>
-## 8. 📩 Kontakt und Fehler melden
+## 7. 📩 Kontakt und Fehler melden
 
 Du hast einen Fehler entdeckt, ein Thema fehlt oder irgendwas funktioniert nicht?
 Schreib mir einfach auf Instagram: **[@devloopmoon](https://instagram.com/devloopmoon)**
